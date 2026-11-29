@@ -10,7 +10,9 @@ A curated list of places to find free printable math worksheets for kindergarten
 
 Every site below lets you print worksheets for free. Where a site also sells something (a membership, workbooks), the table says so.
 
-**Contents:** [English](#english) · [Deutsch](#deutsch) · [Practice online](#practice-online) · [Our own worksheets](#our-own-worksheets)
+> We check every link and entry and update these lists from time to time, at least every 90 days. Last checked: 2026-11-29.
+
+**Contents:** [English](#english) · [Deutsch](#deutsch) · [Our own worksheets](#our-own-worksheets)
 
 ## English
 
@@ -18,7 +20,7 @@ Every site below lets you print worksheets for free. Where a site also sells som
 |------|--------|--------------|
 | [Math-Drills](https://www.math-drills.com/) | K and up | Thousands of free worksheets on every basic topic, with answer keys. Some can be filled in on screen. |
 | [K5 Learning](https://www.k5learning.com/free-math-worksheets) | K–6 | Free printable worksheets, answers on the second page. Optional membership and workbooks. |
-| [Math Salamanders](https://www.math-salamanders.com/) | K–6 | Free worksheets from place value to word problems, plus online quizzes with hints. Optional membership. |
+| [Math Salamanders](https://www.math-salamanders.com/) | K–6 | Free worksheets from place value to word problems. Optional membership. |
 | [Common Core Sheets](https://www.commoncoresheets.com/) | K–5 | Free worksheets sorted by grade, with an answer column for quick checking. Ad-supported. |
 | [Dad's Worksheets](https://www.dadsworksheets.com/) | Pre-K–6 | Thousands of printable PDFs with answer keys, free for home and classroom, no sign-up. Generators for your own sheets. Optional ad-free plan. |
 | [Homeschool Math](https://www.homeschoolmath.net/worksheets/) | 1–7 | Worksheet generators and ready-made sheets per grade, answer key on the second page. Free to copy for home and classroom. |
@@ -40,17 +42,9 @@ Every site below lets you print worksheets for free. Where a site also sells som
 | [Grundschule Arbeitsblätter](https://www.grundschule-arbeitsblaetter.de/) | 1–4 | Alle Arbeitsblätter kostenlos, dazu ein Arbeitsblatt-Generator für Mathe. |
 | [Grundschulstoff](https://www.grundschulstoff.de/) | Grundschule | Arbeitsblätter als PDF, kostenlos für Schule und zu Hause. |
 | [Legakulie](https://www.legakulie.de/) | Grundschule und Sekundarstufe | Alle Materialien kostenlos, auch für Mathe. |
+| [LL-Web: Mathematik](https://vs-material.wegerer.at/mathe/m.htm) | Volksschule | Arbeitsblätter und Karteien von Lehrkräften, vom Zahlenraum 10 bis zur schriftlichen Division, kostenfrei (Österreich). |
 | [allgemeinbildung.ch](https://www.allgemeinbildung.ch/) | Vorschule und Schule | Arbeitsblätter als PDF und Online-Übungen, auch zu Mathe; kostenlos, ohne Anmeldung (Schweiz). |
 | [Grundschulkönig](https://www.grundschulkoenig.de/mathe/) | 1–4 | Kostenlose Beispielblätter zu Zahlenräumen, Einmaleins, Uhrzeit, Verdoppeln und Halbieren; größere Pakete im Shop. |
-
-## Practice online
-
-| Site | Grades | What you get |
-|------|--------|--------------|
-| [Khan Academy](https://www.khanacademy.org/math) | K and up | Free lessons and practice from a nonprofit. |
-| [Khan Academy Kids](https://www.khanacademy.org/kids) | Ages 2–8 | Free app for early learners, from preschool to grade 2. |
-| [ANTON](https://anton.app/de/) | Vorschule bis Abitur | Kostenlose Lern-App und Website ohne Werbung, Mathe mit direkter Rückmeldung (German, more languages). |
-| [Schlaukopf](https://www.schlaukopf.de/) | Klasse 1–4 and up | Kostenlose Online-Quizze mit direkter Rückmeldung (German). |
 
 ## Our own worksheets
 
@@ -75,9 +69,14 @@ Free PDFs from Solve To Play, each with an answer key, in A4 and US Letter (Germ
 
 All worksheets: [solvetoplay.com/worksheets](https://solvetoplay.com/worksheets/) · [solvetoplay.com/de/arbeitsblaetter](https://solvetoplay.com/de/arbeitsblaetter/)
 
+## More lists
+
+- [Free Math Tools](https://github.com/solvetoplay/free-math-tools): number lines, ten frames, clocks and charts, on screen or to print
+- [Screen Time Guides for Parents](https://github.com/solvetoplay/screen-time-guides): how much screen time at which age, family rules and iPhone and iPad settings
+
 ## Suggest a site
 
-Know a site with free math worksheets for these grades? Write to support@solvetoplay.com. A site gets in when its worksheets can be printed for free.
+Know a site with free math worksheets for these grades? Write to support@solvetoplay.com. A site gets in when its worksheets can be printed for free and it is not a practice app or game.
 
 ---
 
