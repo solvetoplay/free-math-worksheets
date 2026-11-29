@@ -8,7 +8,7 @@
 
 A curated list of places to find free printable math worksheets for kindergarten to grade 4 (Klasse 1 bis 4): times tables, addition and subtraction, place value, time and more.
 
-Every site below lets you print worksheets for free. Where a site also sells something (a membership, workbooks), the table says so.
+Every site below lets you print worksheets for free. Some also sell memberships, workbooks or curricula; you don't need them for the free sheets.
 
 > We check every link and entry and update these lists from time to time, at least every 90 days. Last checked: 2026-11-29.
 
@@ -21,7 +21,7 @@ Every site below lets you print worksheets for free. Where a site also sells som
 | [Math-Drills](https://www.math-drills.com/) | K and up | Thousands of free worksheets on every basic topic, with answer keys. Some can be filled in on screen. |
 | [K5 Learning](https://www.k5learning.com/free-math-worksheets) | K–6 | Free printable worksheets, answers on the second page. Optional membership and workbooks. |
 | [Math Salamanders](https://www.math-salamanders.com/) | K–6 | Free worksheets from place value to word problems. Optional membership. |
-| [Common Core Sheets](https://www.commoncoresheets.com/) | K–5 | Free worksheets sorted by grade, with an answer column for quick checking. Ad-supported. |
+| [Common Core Sheets](https://www.commoncoresheets.com/) | K–8 | Free worksheets sorted by grade, with an answer column for quick checking. Ad-supported. |
 | [Dad's Worksheets](https://www.dadsworksheets.com/) | Pre-K–6 | Thousands of printable PDFs with answer keys, free for home and classroom, no sign-up. Generators for your own sheets. Optional ad-free plan. |
 | [Homeschool Math](https://www.homeschoolmath.net/worksheets/) | 1–7 | Worksheet generators and ready-made sheets per grade, answer key on the second page. Free to copy for home and classroom. |
 | [Math-Aids](https://www.math-aids.com/) | K–12 | A worksheet generator: every sheet is new, as a PDF with answer key. Ad-supported. |
