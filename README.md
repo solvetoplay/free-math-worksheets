@@ -20,10 +20,12 @@ Every site below lets you print worksheets for free. Where a site also sells som
 | [K5 Learning](https://www.k5learning.com/free-math-worksheets) | K–6 | Free printable worksheets, answers on the second page. Optional membership and workbooks. |
 | [Math Salamanders](https://www.math-salamanders.com/) | K–6 | Free worksheets from place value to word problems, plus online quizzes with hints. Optional membership. |
 | [Common Core Sheets](https://www.commoncoresheets.com/) | K–5 | Free worksheets sorted by grade, with an answer column for quick checking. Ad-supported. |
+| [Dad's Worksheets](https://www.dadsworksheets.com/) | Pre-K–6 | Thousands of printable PDFs with answer keys, free for home and classroom, no sign-up. Generators for your own sheets. Optional ad-free plan. |
+| [Homeschool Math](https://www.homeschoolmath.net/worksheets/) | 1–7 | Worksheet generators and ready-made sheets per grade, answer key on the second page. Free to copy for home and classroom. |
 | [Math-Aids](https://www.math-aids.com/) | K–12 | A worksheet generator: every sheet is new, as a PDF with answer key. Ad-supported. |
 | [Math is Fun](https://www.mathsisfun.com/worksheets/) | K–8 | Thousands of variations per worksheet, printed with or without answers. |
-| [Corbettmaths Primary](https://corbettmathsprimary.com/) | UK primary | Worksheets with answers, daily “5-a-day” practice and short videos. |
-| [NRICH](https://nrich.maths.org/students/primary) | UK primary | Problems and puzzles for thinking about math, from the University of Cambridge. |
+| [Corbettmaths Primary](https://corbettmathsprimary.com/content/) | UK primary | A worksheet with answers and a short video for each topic, plus daily “5-a-day” practice. |
+| [NRICH](https://nrich.maths.org/parents) | Early years and primary | Activities and puzzles to try at home, from the University of Cambridge's Millennium Mathematics Project. |
 
 ### Free samples, paid library
 
@@ -38,6 +40,7 @@ Every site below lets you print worksheets for free. Where a site also sells som
 | [Grundschule Arbeitsblätter](https://www.grundschule-arbeitsblaetter.de/) | 1–4 | Alle Arbeitsblätter kostenlos, dazu ein Arbeitsblatt-Generator für Mathe. |
 | [Grundschulstoff](https://www.grundschulstoff.de/) | Grundschule | Arbeitsblätter als PDF, kostenlos für Schule und zu Hause. |
 | [Legakulie](https://www.legakulie.de/) | Grundschule und Sekundarstufe | Alle Materialien kostenlos, auch für Mathe. |
+| [allgemeinbildung.ch](https://www.allgemeinbildung.ch/) | Vorschule und Schule | Arbeitsblätter als PDF und Online-Übungen, auch zu Mathe; kostenlos, ohne Anmeldung (Schweiz). |
 | [Grundschulkönig](https://www.grundschulkoenig.de/mathe/) | 1–4 | Kostenlose Beispielblätter zu Zahlenräumen, Einmaleins, Uhrzeit, Verdoppeln und Halbieren; größere Pakete im Shop. |
 
 ## Practice online
@@ -45,6 +48,8 @@ Every site below lets you print worksheets for free. Where a site also sells som
 | Site | Grades | What you get |
 |------|--------|--------------|
 | [Khan Academy](https://www.khanacademy.org/math) | K and up | Free lessons and practice from a nonprofit. |
+| [Khan Academy Kids](https://www.khanacademy.org/kids) | Ages 2–8 | Free app for early learners, from preschool to grade 2. |
+| [ANTON](https://anton.app/de/) | Vorschule bis Abitur | Kostenlose Lern-App und Website ohne Werbung, Mathe mit direkter Rückmeldung (German, more languages). |
 | [Schlaukopf](https://www.schlaukopf.de/) | Klasse 1–4 and up | Kostenlose Online-Quizze mit direkter Rückmeldung (German). |
 
 ## Our own worksheets
@@ -72,8 +77,8 @@ All worksheets: [solvetoplay.com/worksheets](https://solvetoplay.com/worksheets/
 
 ## Suggest a site
 
-Know a site with free math worksheets for these grades? Write to hello@solvetoplay.com. A site gets in when its worksheets can be printed for free.
+Know a site with free math worksheets for these grades? Write to support@solvetoplay.com. A site gets in when its worksheets can be printed for free.
 
 ---
 
-Last checked: 2026-11-29. Sites change; if a link is broken or a site is no longer free, write to hello@solvetoplay.com.
+Last checked: 2026-11-29. Sites change; if a link is broken or a site is no longer free, write to support@solvetoplay.com.
