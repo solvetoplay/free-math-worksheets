@@ -1,0 +1,79 @@
+<p align="center">
+  <img src="app-icon.png" alt="Solve To Play" width="96" height="96">
+</p>
+
+# Free Math Worksheets
+
+> Maintained by [Solve To Play](https://solvetoplay.com), an iPhone and iPad app that locks games until your kid solves a few math tasks.
+
+A curated list of places to find free printable math worksheets for kindergarten to grade 4 (Klasse 1 bis 4): times tables, addition and subtraction, place value, time and more.
+
+Every site below lets you print worksheets for free. Where a site also sells something (a membership, workbooks), the table says so.
+
+**Contents:** [English](#english) · [Deutsch](#deutsch) · [Practice online](#practice-online) · [Our own worksheets](#our-own-worksheets)
+
+## English
+
+| Site | Grades | What you get |
+|------|--------|--------------|
+| [Math-Drills](https://www.math-drills.com/) | K and up | Thousands of free worksheets on every basic topic, with answer keys. Some can be filled in on screen. |
+| [K5 Learning](https://www.k5learning.com/free-math-worksheets) | K–6 | Free printable worksheets, answers on the second page. Optional membership and workbooks. |
+| [Math Salamanders](https://www.math-salamanders.com/) | K–6 | Free worksheets from place value to word problems, plus online quizzes with hints. Optional membership. |
+| [Common Core Sheets](https://www.commoncoresheets.com/) | K–5 | Free worksheets sorted by grade, with an answer column for quick checking. Ad-supported. |
+| [Math-Aids](https://www.math-aids.com/) | K–12 | A worksheet generator: every sheet is new, as a PDF with answer key. Ad-supported. |
+| [Math is Fun](https://www.mathsisfun.com/worksheets/) | K–8 | Thousands of variations per worksheet, printed with or without answers. |
+| [Corbettmaths Primary](https://corbettmathsprimary.com/) | UK primary | Worksheets with answers, daily “5-a-day” practice and short videos. |
+| [NRICH](https://nrich.maths.org/students/primary) | UK primary | Problems and puzzles for thinking about math, from the University of Cambridge. |
+
+### Free samples, paid library
+
+| Site | Grades | What you get |
+|------|--------|--------------|
+| [Math Worksheets 4 Kids](https://www.mathworksheets4kids.com/) | K–12 | Free sample worksheets with answer keys; the full library needs a subscription. |
+
+## Deutsch
+
+| Website | Klassen | Was es gibt |
+|---------|---------|-------------|
+| [Grundschule Arbeitsblätter](https://www.grundschule-arbeitsblaetter.de/) | 1–4 | Alle Arbeitsblätter kostenlos, dazu ein Arbeitsblatt-Generator für Mathe. |
+| [Grundschulstoff](https://www.grundschulstoff.de/) | Grundschule | Arbeitsblätter als PDF, kostenlos für Schule und zu Hause. |
+| [Legakulie](https://www.legakulie.de/) | Grundschule und Sekundarstufe | Alle Materialien kostenlos, auch für Mathe. |
+| [Grundschulkönig](https://www.grundschulkoenig.de/mathe/) | 1–4 | Kostenlose Beispielblätter zu Zahlenräumen, Einmaleins, Uhrzeit, Verdoppeln und Halbieren; größere Pakete im Shop. |
+
+## Practice online
+
+| Site | Grades | What you get |
+|------|--------|--------------|
+| [Khan Academy](https://www.khanacademy.org/math) | K and up | Free lessons and practice from a nonprofit. |
+| [Schlaukopf](https://www.schlaukopf.de/) | Klasse 1–4 and up | Kostenlose Online-Quizze mit direkter Rückmeldung (German). |
+
+## Our own worksheets
+
+Free PDFs from Solve To Play, each with an answer key, in A4 and US Letter (German sheets in A4). The tasks come from the same task generator the app uses.
+
+| Worksheet | Grade | Deutsch | Klasse |
+|-----------|-------|---------|--------|
+| [Times tables: the 2s](https://solvetoplay.com/worksheets/times-tables-2/) | Grade 2–3 | [Einmaleins: die 2er-Reihe](https://solvetoplay.com/de/arbeitsblaetter/einmaleins-2er-reihe/) | 2 |
+| [Times tables: the 3s](https://solvetoplay.com/worksheets/times-tables-3/) | Grade 2–3 | [Einmaleins: die 3er-Reihe](https://solvetoplay.com/de/arbeitsblaetter/einmaleins-3er-reihe/) | 2 |
+| [Times tables: the 4s](https://solvetoplay.com/worksheets/times-tables-4/) | Grade 2–3 | [Einmaleins: die 4er-Reihe](https://solvetoplay.com/de/arbeitsblaetter/einmaleins-4er-reihe/) | 2 |
+| [Times tables: the 5s](https://solvetoplay.com/worksheets/times-tables-5/) | Grade 2–3 | [Einmaleins: die 5er-Reihe](https://solvetoplay.com/de/arbeitsblaetter/einmaleins-5er-reihe/) | 2 |
+| [Times tables: the 6s](https://solvetoplay.com/worksheets/times-tables-6/) | Grade 2–3 | [Einmaleins: die 6er-Reihe](https://solvetoplay.com/de/arbeitsblaetter/einmaleins-6er-reihe/) | 2 |
+| [Times tables: the 7s](https://solvetoplay.com/worksheets/times-tables-7/) | Grade 2–3 | [Einmaleins: die 7er-Reihe](https://solvetoplay.com/de/arbeitsblaetter/einmaleins-7er-reihe/) | 2 |
+| [Times tables: the 8s](https://solvetoplay.com/worksheets/times-tables-8/) | Grade 2–3 | [Einmaleins: die 8er-Reihe](https://solvetoplay.com/de/arbeitsblaetter/einmaleins-8er-reihe/) | 2 |
+| [Times tables: the 9s](https://solvetoplay.com/worksheets/times-tables-9/) | Grade 2–3 | [Einmaleins: die 9er-Reihe](https://solvetoplay.com/de/arbeitsblaetter/einmaleins-9er-reihe/) | 2 |
+| [Times tables: the 10s](https://solvetoplay.com/worksheets/times-tables-10/) | Grade 2–3 | [Einmaleins: die 10er-Reihe](https://solvetoplay.com/de/arbeitsblaetter/einmaleins-10er-reihe/) | 2 |
+| [Times tables: all mixed up](https://solvetoplay.com/worksheets/times-tables-mixed/) | Grade 3 | [Einmaleins: alles gemischt](https://solvetoplay.com/de/arbeitsblaetter/einmaleins-gemischt/) | 2–3 |
+| [Plus and minus up to 10](https://solvetoplay.com/worksheets/addition-subtraction-to-10/) | Kindergarten–Grade 1 | [Plus und Minus bis 10](https://solvetoplay.com/de/arbeitsblaetter/plus-minus-bis-10/) | 1 |
+| [Plus and minus up to 20](https://solvetoplay.com/worksheets/addition-subtraction-to-20/) | Grade 1 | [Plus und Minus bis 20](https://solvetoplay.com/de/arbeitsblaetter/plus-minus-bis-20/) | 1 |
+| [Plus and minus up to 100](https://solvetoplay.com/worksheets/addition-subtraction-to-100/) | Grade 2 | [Plus und Minus bis 100](https://solvetoplay.com/de/arbeitsblaetter/plus-minus-bis-100/) | 2 |
+| [Missing numbers up to 20](https://solvetoplay.com/worksheets/missing-numbers-to-20/) | Grade 1 | [Lückenaufgaben bis 20](https://solvetoplay.com/de/arbeitsblaetter/lueckenaufgaben-bis-20/) | 1 |
+
+All worksheets: [solvetoplay.com/worksheets](https://solvetoplay.com/worksheets/) · [solvetoplay.com/de/arbeitsblaetter](https://solvetoplay.com/de/arbeitsblaetter/)
+
+## Suggest a site
+
+Know a site with free math worksheets for these grades? Write to hello@solvetoplay.com. A site gets in when its worksheets can be printed for free.
+
+---
+
+Last checked: 2026-11-29. Sites change; if a link is broken or a site is no longer free, write to hello@solvetoplay.com.
