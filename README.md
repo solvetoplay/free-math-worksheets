@@ -72,6 +72,12 @@ Free PDFs from Solve To Play, each with an answer key, in A4 and US Letter (Germ
 | [Plus and minus up to 1000](https://solvetoplay.com/worksheets/addition-subtraction-to-1000/) | Grade 3–4 | [Plus und Minus bis 1000](https://solvetoplay.com/de/arbeitsblaetter/plus-minus-bis-1000/) | 3–4 |
 | [Missing numbers up to 20](https://solvetoplay.com/worksheets/missing-numbers-to-20/) | Grade 1 | [Lückenaufgaben bis 20](https://solvetoplay.com/de/arbeitsblaetter/lueckenaufgaben-bis-20/) | 1 |
 | [Missing numbers up to 100](https://solvetoplay.com/worksheets/missing-numbers-to-100/) | Grade 2 | [Lückenaufgaben bis 100](https://solvetoplay.com/de/arbeitsblaetter/lueckenaufgaben-bis-100/) | 2 |
+| [Telling time: half hours](https://solvetoplay.com/worksheets/telling-time-half-hours/) | Grade 1 | [Uhr lesen: halbe Stunden](https://solvetoplay.com/de/arbeitsblaetter/uhr-lesen-halbe-stunden/) | 1–2 |
+| [Telling time: every 5 minutes](https://solvetoplay.com/worksheets/telling-time-5-minutes/) | Grade 2 | [Uhr lesen: 5-Minuten-Schritte](https://solvetoplay.com/de/arbeitsblaetter/uhr-lesen-5-minuten/) | 2 |
+| [Telling time: every minute](https://solvetoplay.com/worksheets/telling-time-minutes/) | Grade 3 | [Uhr lesen: minutengenau](https://solvetoplay.com/de/arbeitsblaetter/uhr-lesen-minuten/) | 3 |
+| [Number walls up to 20](https://solvetoplay.com/worksheets/number-walls-to-20/) | Grade 1 | [Zahlenmauern bis 20](https://solvetoplay.com/de/arbeitsblaetter/zahlenmauern-bis-20/) | 1 |
+| [Number walls up to 100](https://solvetoplay.com/worksheets/number-walls-to-100/) | Grade 2 | [Zahlenmauern bis 100](https://solvetoplay.com/de/arbeitsblaetter/zahlenmauern-bis-100/) | 2 |
+| [Number walls up to 1000](https://solvetoplay.com/worksheets/number-walls-to-1000/) | Grade 3–4 | [Zahlenmauern bis 1000](https://solvetoplay.com/de/arbeitsblaetter/zahlenmauern-bis-1000/) | 3–4 |
 
 By grade: [1st grade](https://solvetoplay.com/worksheets/1st-grade-math/) · [2nd grade](https://solvetoplay.com/worksheets/2nd-grade-math/) · [3rd grade](https://solvetoplay.com/worksheets/3rd-grade-math/) · [4th grade](https://solvetoplay.com/worksheets/4th-grade-math/)
 
