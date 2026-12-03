@@ -61,11 +61,21 @@ Free PDFs from Solve To Play, each with an answer key, in A4 and US Letter (Germ
 | [Times tables: the 8s](https://solvetoplay.com/worksheets/times-tables-8/) | Grade 2–3 | [Einmaleins: die 8er-Reihe](https://solvetoplay.com/de/arbeitsblaetter/einmaleins-8er-reihe/) | 2 |
 | [Times tables: the 9s](https://solvetoplay.com/worksheets/times-tables-9/) | Grade 2–3 | [Einmaleins: die 9er-Reihe](https://solvetoplay.com/de/arbeitsblaetter/einmaleins-9er-reihe/) | 2 |
 | [Times tables: the 10s](https://solvetoplay.com/worksheets/times-tables-10/) | Grade 2–3 | [Einmaleins: die 10er-Reihe](https://solvetoplay.com/de/arbeitsblaetter/einmaleins-10er-reihe/) | 2 |
+| [Times tables: the 11s](https://solvetoplay.com/worksheets/times-tables-11/) | Grade 4 | [Einmaleins: die 11er-Reihe](https://solvetoplay.com/de/arbeitsblaetter/einmaleins-11er-reihe/) | 4 |
+| [Times tables: the 12s](https://solvetoplay.com/worksheets/times-tables-12/) | Grade 4 | [Einmaleins: die 12er-Reihe](https://solvetoplay.com/de/arbeitsblaetter/einmaleins-12er-reihe/) | 4 |
 | [Times tables: all mixed up](https://solvetoplay.com/worksheets/times-tables-mixed/) | Grade 3 | [Einmaleins: alles gemischt](https://solvetoplay.com/de/arbeitsblaetter/einmaleins-gemischt/) | 2–3 |
+| [Division: all mixed up](https://solvetoplay.com/worksheets/division-mixed/) | Grade 3–4 | [Geteiltaufgaben gemischt](https://solvetoplay.com/de/arbeitsblaetter/geteiltaufgaben-gemischt/) | 2–4 |
+| [Missing factors](https://solvetoplay.com/worksheets/missing-factors/) | Grade 3–4 | [Mal-Lückenaufgaben](https://solvetoplay.com/de/arbeitsblaetter/mal-lueckenaufgaben/) | 3–4 |
 | [Plus and minus up to 10](https://solvetoplay.com/worksheets/addition-subtraction-to-10/) | Kindergarten–Grade 1 | [Plus und Minus bis 10](https://solvetoplay.com/de/arbeitsblaetter/plus-minus-bis-10/) | 1 |
 | [Plus and minus up to 20](https://solvetoplay.com/worksheets/addition-subtraction-to-20/) | Grade 1 | [Plus und Minus bis 20](https://solvetoplay.com/de/arbeitsblaetter/plus-minus-bis-20/) | 1 |
 | [Plus and minus up to 100](https://solvetoplay.com/worksheets/addition-subtraction-to-100/) | Grade 2 | [Plus und Minus bis 100](https://solvetoplay.com/de/arbeitsblaetter/plus-minus-bis-100/) | 2 |
+| [Plus and minus up to 1000](https://solvetoplay.com/worksheets/addition-subtraction-to-1000/) | Grade 3–4 | [Plus und Minus bis 1000](https://solvetoplay.com/de/arbeitsblaetter/plus-minus-bis-1000/) | 3–4 |
 | [Missing numbers up to 20](https://solvetoplay.com/worksheets/missing-numbers-to-20/) | Grade 1 | [Lückenaufgaben bis 20](https://solvetoplay.com/de/arbeitsblaetter/lueckenaufgaben-bis-20/) | 1 |
+| [Missing numbers up to 100](https://solvetoplay.com/worksheets/missing-numbers-to-100/) | Grade 2 | [Lückenaufgaben bis 100](https://solvetoplay.com/de/arbeitsblaetter/lueckenaufgaben-bis-100/) | 2 |
+
+By grade: [1st grade](https://solvetoplay.com/worksheets/1st-grade-math/) · [2nd grade](https://solvetoplay.com/worksheets/2nd-grade-math/) · [3rd grade](https://solvetoplay.com/worksheets/3rd-grade-math/) · [4th grade](https://solvetoplay.com/worksheets/4th-grade-math/)
+
+Nach Klassenstufe: [1. Klasse](https://solvetoplay.com/de/arbeitsblaetter/mathe-klasse-1/) · [2. Klasse](https://solvetoplay.com/de/arbeitsblaetter/mathe-klasse-2/) · [3. Klasse](https://solvetoplay.com/de/arbeitsblaetter/mathe-klasse-3/) · [4. Klasse](https://solvetoplay.com/de/arbeitsblaetter/mathe-klasse-4/)
 
 All worksheets: [solvetoplay.com/worksheets](https://solvetoplay.com/worksheets/) · [solvetoplay.com/de/arbeitsblaetter](https://solvetoplay.com/de/arbeitsblaetter/)
 
